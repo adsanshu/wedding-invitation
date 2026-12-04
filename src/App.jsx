@@ -36,11 +36,11 @@ function App() {
             </div>
 
             <p className="couple-name">
-              Bride <span>&</span> Groom
+              pushpanjali Sharma<span>&</span> govinda sharma 
             </p>
 
             <p className="date">
-              00 • 00 • 2026
+              21 • 04 • 2027
             </p>
 
             <button
@@ -199,9 +199,9 @@ function App() {
                 <h1>मेहंदी समारोह</h1>
                 <p>रिश्तों और खुशियों से भरी मेहंदी की शाम।</p>
                 <div className="detail-info">
-                  <p>📅 तिथि: जल्द घोषित होगी</p>
+                  <p>📅 तिथि:21/04/2027</p>
                   <p>🕐 समय: जल्द घोषित होगा</p>
-                  <p>📍 स्थान: जल्द घोषित होगा</p>
+                  <p>📍 स्थान:शर्मा सदन 7.o ,कसदेवरा बंगरा, महाराजगंज, सिवान, बिहार(841238)</p>
                 </div>
               </>
             )}
