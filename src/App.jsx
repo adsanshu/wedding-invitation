@@ -77,6 +77,18 @@ function App() {
           </p>
 
           <section className="events-grid">
+            <div
+              className="event-card"
+              onClick={() => {
+                setSelectedEvent("haldi");
+                setScreen("event-detail");
+              }}
+            >
+              <span className="event-icon">🌼🎁</span>
+              <h2>तिलक</h2>
+              <p>शुभ आरंभ एवं तिलक समारोह</p>
+              <small>तिथि: April 18th, 2027 • समय: 06:00AM</small>
+            </div>
 
             <div
               className="event-card"
@@ -88,7 +100,7 @@ function App() {
               <span className="event-icon">🌼</span>
               <h2>हल्दी</h2>
               <p>शुभ आरंभ एवं हल्दी समारोह</p>
-              <small>तिथि • समय</small>
+              <small>तिथि: 21th April 2027 • समय: 3:00AM</small>
             </div>
 
             <div
@@ -101,7 +113,7 @@ function App() {
               <span className="event-icon">🌿</span>
               <h2>मेहंदी</h2>
               <p>मेहंदी एवं मंगल गीत</p>
-              <small>तिथि • समय</small>
+              <small>तिथि: 20th April 2027 • समय: 8:00AM</small>
             </div>
 
             <div
@@ -114,7 +126,7 @@ function App() {
               <span className="event-icon">🪔</span>
               <h2>तिलक</h2>
               <p>तिलक एवं पारिवारिक मिलन</p>
-              <small>तिथि • समय</small>
+              <small>तिथि: 18th April 2027 • समय: 04:00AM</small>
             </div>
 
             <div
@@ -127,7 +139,7 @@ function App() {
               <span className="event-icon">🎶</span>
               <h2>संगीत</h2>
               <p>संगीत एवं सांस्कृतिक संध्या</p>
-              <small>तिथि • समय</small>
+              <small>तिथि: 20th April 2027 • समय: 8:00AM</small>
             </div>
 
             <div
@@ -140,7 +152,7 @@ function App() {
               <span className="event-icon">💍</span>
               <h2>शुभ विवाह</h2>
               <p>विवाह एवं शुभ फेरे</p>
-              <small>तिथि • समय</small>
+              <small>तिथि: 21th April 2027 • समय: 7:00AM</small>
             </div>
 
           </section>
@@ -174,9 +186,9 @@ function App() {
                 <h1>हल्दी समारोह</h1>
                 <p>शुभ विवाह से पहले हल्दी का मंगलमय कार्यक्रम।</p>
                 <div className="detail-info">
-                  <p>📅 तिथि: जल्द घोषित होगी</p>
-                  <p>🕐 समय: जल्द घोषित होगा</p>
-                  <p>📍 स्थान: जल्द घोषित होगा</p>
+                  <p>📅 तिथि:21/04/2027</p>
+                  <p>🕐 समय: 2:00AM</p>
+                  <p>📍 स्थान: शर्मा सदन 7.o ,कसदेवरा बंगरा, महाराजगंज, सिवान, बिहार(841238)</p>
                 </div>
               </>
             )}
@@ -202,7 +214,7 @@ function App() {
                 <div className="detail-info">
                   <p>📅 तिथि: जल्द घोषित होगी</p>
                   <p>🕐 समय: जल्द घोषित होगा</p>
-                  <p>📍 स्थान: जल्द घोषित होगा</p>
+                  <p>📍 स्थान: शर्मा सदन 7.o ,कसदेवरा बंगरा, महाराजगंज, सिवान, बिहार(841238)</p>
                 </div>
               </>
             )}
@@ -215,7 +227,7 @@ function App() {
                 <div className="detail-info">
                   <p>📅 तिथि: जल्द घोषित होगी</p>
                   <p>🕐 समय: जल्द घोषित होगा</p>
-                  <p>📍 स्थान: जल्द घोषित होगा</p>
+                  <p>📍 स्थान: शर्मा सदन 7.o ,कसदेवरा बंगरा, महाराजगंज, सिवान, बिहार(841238)</p>
                 </div>
               </>
             )}
@@ -228,7 +240,7 @@ function App() {
                 <div className="detail-info">
                   <p>📅 तिथि: जल्द घोषित होगी</p>
                   <p>🕐 समय: जल्द घोषित होगा</p>
-                  <p>📍 स्थान: जल्द घोषित होगा</p>
+                  <p>📍 स्थान: शर्मा सदन 7.o ,कसदेवरा बंगरा, महाराजगंज, सिवान, बिहार(841238)</p>
                 </div>
               </>
             )}
