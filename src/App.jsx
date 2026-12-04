@@ -377,7 +377,7 @@ function App() {
 
         <a
           className="map-button"
-          href="https://maps.app.goo.gl/WkLsbf6KQz2o6bGs5"
+          href="https://drive.google.com/file/d/1P2GpqsDZdOL4Fv0XdxJ31sQo3ycvUGhF/view?usp=drivesdk"
           target="_blank"
           rel="noreferrer"
         >
