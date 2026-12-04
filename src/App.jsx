@@ -330,6 +330,7 @@ function App() {
   </main>
 )}
     {/* VENUE */}
+
 {screen === "venue" && (
   <main className="venue-screen">
     <button
@@ -356,25 +357,38 @@ function App() {
         शहर • जिला • राज्य
       </p>
 
-      <a
-  className="map-button"
-  href="https://maps.app.goo.gl/LYPdRtVz3GCmqpbG9"
-  target="_blank"
-  rel="noreferrer"
->
-  📍 Google Maps पर देखें
-</a>
-  <a
-  className="map-button"
-  href="https://maps.app.goo.gl/WkLsbf6KQz2o6bGs5"
-  target="_blank"
-  rel="noreferrer"
->
-  📍 Visit SHARMA SADAN 7.0
-</a>    
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: "15px",
+          marginTop: "20px"
+        }}
+      >
+        <a
+          className="map-button"
+          href="https://maps.app.goo.gl/LYPdRtVz3GCmqpbG9"
+          target="_blank"
+          rel="noreferrer"
+        >
+          📍 Google Maps पर देखें
+        </a>
+
+        <a
+          className="map-button"
+          href="https://maps.app.goo.gl/WkLsbf6KQz2o6bGs5"
+          target="_blank"
+          rel="noreferrer"
+        >
+          📍 Visit SHARMA SADAN 7.0
+        </a>
+      </div>
+
     </section>
   </main>
-)}  
+)}
+
 
       {/* FAMILY */}
 {screen === "family" && (
