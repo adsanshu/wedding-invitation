@@ -358,12 +358,20 @@ function App() {
 
       <a
   className="map-button"
-  href="https://www.google.com/maps"
+  href="https://maps.app.goo.gl/LYPdRtVz3GCmqpbG9"
   target="_blank"
   rel="noreferrer"
 >
   📍 Google Maps पर देखें
 </a>
+  <a
+  className="map-button"
+  href="https://maps.app.goo.gl/WkLsbf6KQz2o6bGs5"
+  target="_blank"
+  rel="noreferrer"
+>
+  📍 Visit SHARMA SADAN 7.0
+</a>    
     </section>
   </main>
 )}  
